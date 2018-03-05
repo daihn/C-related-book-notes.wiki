@@ -3,6 +3,7 @@
 * 1.声明和初始化
   * [基本数据类型](https://github.com/daihn/ReadNotes/wiki/%E5%9F%BA%E6%9C%AC%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
   - [全局声明extern](https://github.com/daihn/ReadNotes/wiki/%E5%AE%9A%E4%B9%89%E4%B8%80%E4%B8%AA%E5%85%A8%E5%B1%80%E5%8F%98%E9%87%8F%E6%88%96%E8%80%85%E5%87%BD%E6%95%B0)
+  - [不透明数据类型](https://github.com/daihn/ReadNotes/wiki/%E4%B8%8D%E9%80%8F%E6%98%8E%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
 * [2.结构、联合和枚举]
 * [3.表达式]
 * [4.指针]
