@@ -10,7 +10,7 @@
 * [5.空指针]
 
 #### C缺陷与陷阱
-* 0.[导读](https://github.com/daihn/C-related-book-notes/wiki/%E5%AF%BC%E8%AF%BB)
+* [0.导读](https://github.com/daihn/C-related-book-notes/wiki/%E5%AF%BC%E8%AF%BB)
 * 1.词法“陷阱”
 * 2.语法“陷阱”
 * 3.语义“陷阱”
