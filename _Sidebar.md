@@ -11,7 +11,7 @@
 
 #### C缺陷与陷阱
 * [0.导读](https://github.com/daihn/C-related-book-notes/wiki/%E5%AF%BC%E8%AF%BB)
-* 1.词法“陷阱”
+* [1.词法“陷阱”](https://github.com/daihn/C-related-book-notes/wiki/%E8%AF%8D%E6%B3%95%E2%80%9C%E9%99%B7%E9%98%B1%E2%80%9D)
 * 2.语法“陷阱”
 * 3.语义“陷阱”
 * 4.连接
