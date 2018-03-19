@@ -6,7 +6,7 @@
   - [不透明数据类型](https://github.com/daihn/ReadNotes/wiki/%E4%B8%8D%E9%80%8F%E6%98%8E%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
   - [c语言中的private](https://github.com/daihn/C-related-book-notes/wiki/C%E8%AF%AD%E8%A8%80%E4%B8%AD%E7%9A%84private)
   - [typedef和#define](https://github.com/daihn/C-related-book-notes/wiki/typedef%E5%92%8Cdefine)
-
+  - [先声明后使用](https://github.com/daihn/C-related-book-notes/wiki/%E5%85%88%E5%A3%B0%E6%98%8E%E5%90%8E%E4%BD%BF%E7%94%A8)
 * [2.结构、联合和枚举]
 * [3.表达式]
 * [4.指针]
