@@ -9,6 +9,9 @@
   - [先声明后使用](https://github.com/daihn/C-related-book-notes/wiki/%E5%85%88%E5%A3%B0%E6%98%8E%E5%90%8E%E4%BD%BF%E7%94%A8)
   - [函数指针](https://github.com/daihn/C-related-book-notes/wiki/%E5%87%BD%E6%95%B0%E6%8C%87%E9%92%88)
   - [哨兵值](https://github.com/daihn/C-related-book-notes/wiki/%E5%93%A8%E5%85%B5%E5%80%BC)
+  - [常量指针指针常量](https://github.com/daihn/C-related-book-notes/wiki/%E6%8C%87%E9%92%88%E5%B8%B8%E9%87%8F%E5%92%8C%E5%B8%B8%E9%87%8F%E6%8C%87%E9%92%88)
+
+
 * [2.结构、联合和枚举]
   - [结构体中的位域](https://github.com/daihn/C-related-book-notes/wiki/%E7%BB%93%E6%9E%84%E4%BD%93%E7%9A%84%E4%BD%8D%E5%9F%9F)
 * [3.表达式]
